@@ -1,0 +1,35 @@
+# Ambientes Virtuais
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variáveis de ambiente (Segurança!)
+.env
+
+# Dados (Não versionar dados brutos ou bancos locais pesados)
+data/bronze/*.json
+data/bronze/*.csv
+data/silver/*.parquet
+data/gold/*.parquet
+*.sqlite3
+*.db
+
+# Streamlit e IDEs
+.streamlit/config.toml
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Dados
+data/
+data/bronze/
+data/silver/
+data/gold/

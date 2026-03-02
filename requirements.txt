@@ -1,0 +1,26 @@
+# --- API e Autenticação ---
+requests              # Realiza requisições HTTP para consumir a API de Pokémon
+python-dotenv         # Gerencia variáveis de ambiente (lê o arquivo .env)
+pyjwt                 # Decodifica e manipula tokens JWT para acesso à API protegida
+
+# --- Processamento e Manipulação de Dados ---
+pandas                # Principal biblioteca para manipulação e análise de tabelas (DataFrames)
+numpy                 # Suporte para operações matemáticas e arrays multidimensionais
+pyarrow               # Permite salvar/ler arquivos Parquet (otimizado para camadas Silver/Gold)
+
+# --- Banco de Dados (PostgreSQL) ---
+sqlalchemy            # ORM e motor de conexão para facilitar o uso de SQL no Python
+psycopg2-binary       # Driver oficial para permitir que o Python se comunique com o PostgreSQL
+
+# --- Machine Learning e Análise Avançada ---
+scikit-learn          # Ferramentas para criar modelos preditivos e análise de correlação
+statsmodels           # Necessário para cálculos de linhas de tendência (OLS) no Plotly
+
+# --- Dashboard e Visualização ---
+streamlit             # Framework para construir o dashboard interativo na web
+plotly                # Gráficos dinâmicos e interativos para o dashboard
+seaborn               # Visualizações estatísticas mais refinadas (baseado no Matplotlib)
+matplotlib            # Biblioteca base para geração de gráficos estáticos
+
+# --- Qualidade e Logs ---
+loguru                # Facilita a criação de logs para monitorar o pipeline de ETL
