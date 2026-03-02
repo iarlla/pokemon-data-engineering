@@ -133,7 +133,7 @@ O dashboard foca em responder:
 
 Este projeto foi desenvolvido de forma colaborativa por:
 
-* **ByteCharlles:** Analista de Dados e estudante de Engenharia de Dados. Responsável pela arquitetura de medalhão, modelagem dos dados e lógica de programação em Python.
-* **Iarlla (@caju):** Engenheira de Software e estudante de DevOps. Responsável pela documentação técnica, estruturação da arquitetura de pastas, DevOps (Docker) e programação em Python.
+* [ByteCharlles](https://github.com/ByteCharlles): Analista de Dados e estudante de Engenharia de Dados. Responsável pela arquitetura de medalhão, modelagem dos dados e lógica de programação em Python.
+* [Iarlla](https://github.com/iarlla): Engenheira de Software e estudante de DevOps. Responsável pela documentação técnica, estruturação da arquitetura de pastas, DevOps (Docker) e programação em Python.
 
 > 🤖 **Nota:** Este projeto contou com o auxílio de Inteligência Artificial para depuração de erros e refatoração de código.
